@@ -1,6 +1,6 @@
 - ✨ Hi, I'm Ariane! ✨
 - 🎓 Data Science Student at Universidade Cruzeiro do Sul - UNICSUL.
-- 🌱 I’m currently learning R, Python, SQL, Javascript, etc
+- 🌱 I’m currently learning R, Python, SQL, Javascript, CSS & HTML etc
 - 💞️ I’m looking to collaborate on everything data science related.
      Passionate about data analysis, machine learning, statistics, and the development of data-driven solutions.
 - 😄 Pronouns: she/her
